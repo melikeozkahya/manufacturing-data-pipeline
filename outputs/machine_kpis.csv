@@ -1,0 +1,4 @@
+machine,observations,mean_temperature_c,mean_pressure_bar,defects,defect_rate_pct
+M01,800,180.03,2.51,36,4.5
+M02,773,179.84,2.5,36,4.66
+M03,787,179.88,2.5,69,8.77

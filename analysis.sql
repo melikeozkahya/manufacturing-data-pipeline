@@ -1,0 +1,1 @@
+SELECT machine, COUNT(*) AS observations, ROUND(AVG(temperature_c),2) AS mean_temperature_c, ROUND(AVG(pressure_bar),2) AS mean_pressure_bar, SUM(defect) AS defects, ROUND(100.0*AVG(defect),2) AS defect_rate_pct FROM events GROUP BY machine ORDER BY machine;
